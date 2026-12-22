@@ -53,7 +53,5 @@ The release process happens with GitHub's `hub` CLI.
 1. Create the release in GitHub
 
     ```sh
-    hub release create -oa steam-game-launcher/bin/Release/steam-game-launcher.exe -F RELEASE.md v1.0.0
+    gh release create v1.0.0 steam-game-launcher/bin/Release/steam-game-launcher.exe -F RELEASE.md
     ```
-
-1. A browser page will open, confirm the release happened correctly and you're done!
